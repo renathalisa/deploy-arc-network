@@ -18,5 +18,6 @@
 ## 🚀 Cara Menggunakan Proyek Ini / How to Use This Project
 
 ### 1. Kloning Repositori / Clone the Repository
+```bash
 git clone https://github.com/renathalisa/deploy-arc-network.git
 cd deploy-arc-network
