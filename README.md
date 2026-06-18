@@ -115,5 +115,4 @@ Compile the contract using forge build.
 Deploy the contract using the forge create command provided above.
 
 Interact with your contract using cast call or cast send commands.
-EOF
 
